@@ -13,13 +13,6 @@ An AI-powered Email Writing Assistant that transforms simple instructions into c
   <img src="https://img.shields.io/badge/GenAI-Groq-orange?style=for-the-badge" alt="Groq">
 </p>
 
----
-
-<p align="center">
-  <b>Generate professional emails in seconds using AI.</b>
-</p>
-
----
 
 ## 🚀 Live Application
 
