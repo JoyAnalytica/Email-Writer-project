@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Email Writer</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-envelope"></i>
+            <span><b>AI</b> Email Writer</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#writer"><i class="fa-solid fa-pen"></i> Writer</a>
+            <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+        </div>
+
+    </nav>
+
+
+    <section class="hero">
+
+        <div>
+            <h1>
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                AI Email Writer
+            </h1>
+
+            <p>
+                Turn your ideas into professional emails
+                with the power of GenAI ✨
+            </p>
+        </div>
+
+        <div class="hero-icon">
+            <i class="fa-solid fa-envelope-open-text"></i>
+        </div>
+
+    </section>
+
+
+    <main class="workspace" id="writer">
+
+
+        <!-- Input Panel -->
+
+        <section class="panel">
+
+            <h2>
+                <i class="fa-solid fa-pen"></i>
+                Your Request
+            </h2>
+
+            <textarea
+                id="userInput"
+                placeholder="Write your email request here..."
+            ></textarea>
+
+
+            <div class="options">
+
+                <div class="option-box">
+
+                    <label>
+                        <i class="fa-solid fa-tag"></i>
+                        Tone
+                    </label>
+
+                    <select id="tone">
+                        <option>Formal</option>
+                        <option>Friendly</option>
+                        <option>Professional</option>
+                        <option>Casual</option>
+                    </select>
+
+                </div>
+
+
+                <div class="option-box">
+
+                    <label>
+                        <i class="fa-solid fa-list"></i>
+                        Length
+                    </label>
+
+                    <select id="length">
+                        <option>Short</option>
+                        <option selected>Medium</option>
+                        <option>Long</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <button class="generate-btn" id="generateBtn">
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                Generate Email
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+            <div class="or-text">or</div>
+
+
+            <button class="clear-btn" id="clearBtn">
+
+                <i class="fa-solid fa-rotate"></i>
+
+                Clear All
+
+            </button>
+
+
+            <div class="examples">
+
+                <h3>
+                    <i class="fa-solid fa-lightbulb"></i>
+                    Try Examples:
+                </h3>
+
+                <p class="example">
+                    Write a professional email to HR about a job vacancy.
+                </p>
+
+                <p class="example">
+                    Write a thank you email after an interview.
+                </p>
+
+                <p class="example">
+                    Write an email to a teacher for deadline extension.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Output Panel -->
+
+        <section class="panel">
+
+            <div class="output-header">
+
+                <h2>
+                    <i class="fa-solid fa-envelope"></i>
+                    Generated Email
+                </h2>
+
+                <button class="copy-btn" id="copyBtn">
+
+                    <i class="fa-regular fa-copy"></i>
+                    Copy
+
+                </button>
+
+            </div>
+
+
+            <div id="emailOutput" class="email-output">
+
+                <div class="placeholder">
+
+                    <i class="fa-solid fa-envelope-open-text"></i>
+
+                    <h3>Your email will appear here</h3>
+
+                    <p>
+                        Enter your request and click Generate Email.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div id="status" class="status"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer id="about">
+
+        <p>Made with ❤️ using FastAPI, LangChain & GenAI</p>
+
+        <p>AI Email Writer · Smart · Fast · Helpful</p>
+
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
