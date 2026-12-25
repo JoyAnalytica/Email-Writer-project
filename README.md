@@ -15,12 +15,6 @@ An AI-powered Email Writing Assistant that transforms simple instructions into c
 
 ---
 
-## 📸 Project Preview
-
-<p align="center">
-  <img src="screenshot.png" alt="AI Email Writer Preview" width="100%">
-</p>
-
 <p align="center">
   <b>Generate professional emails in seconds using AI.</b>
 </p>
