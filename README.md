@@ -4,24 +4,35 @@
 
 An AI-powered Email Writing Assistant that transforms simple instructions into clear, professional, and well-structured emails using Generative AI.
 
-\<p align="center">
-&#x20; \<a href="[https://email-writer-project.onrender.com](https://email-writer-project.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Try_Now-6C3BFF?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Try_Now-6C3BFF?style=for-the-badge)" alt="Live Demo">
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge\&logo=python\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)">
-&#x20; \<img src="[https://img.shields.io/badge/GenAI-Groq-orange?style=for-the-badge](https://img.shields.io/badge/GenAI-Groq-orange?style=for-the-badge)">
-\</p>
+<p align="center">
+  <a href="https://email-writer-project.onrender.com">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-TRY_NOW-6C3BFF?style=for-the-badge" alt="Live Demo">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi" alt="FastAPI">
+  <img src="https://img.shields.io/badge/GenAI-Groq-orange?style=for-the-badge" alt="Groq">
+</p>
 
 ---
 
 ## 📸 Project Preview
 
-\<p align="center">
-&#x20; \<img src="screenshot.png" alt="AI Email Writer Application Preview" width="100%">
-\</p>
+<p align="center">
+  <img src="screenshot.png" alt="AI Email Writer Preview" width="100%">
+</p>
 
-\<p align="center">   \<b>Generate professional emails in seconds using AI.\</b> \</p>
+<p align="center">
+  <b>Generate professional emails in seconds using AI.</b>
+</p>
+
+---
+
+## 🚀 Live Demo
+
+🔗 [Try AI Email Writer](https://email-writer-project.onrender.com)
+
+💻 [View Source Code on GitHub](https://github.com/JoyAnalytica/Email-Writer-project)
+
 
 ## 🚀 Live Application
 
