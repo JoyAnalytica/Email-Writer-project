@@ -27,13 +27,6 @@ An AI-powered Email Writing Assistant that transforms simple instructions into c
 
 ---
 
-## 🚀 Live Demo
-
-🔗 [Try AI Email Writer](https://email-writer-project.onrender.com)
-
-💻 [View Source Code on GitHub](https://github.com/JoyAnalytica/Email-Writer-project)
-
-
 ## 🚀 Live Application
 
 🌐 **Live Website:** [AI Email Writer](https://email-writer-project.onrender.com)
